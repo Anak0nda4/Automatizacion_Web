@@ -27,21 +27,6 @@ public class LoginStepdefs {
 
     @Y("me logueo con mi usuario: {string} y contraseña: {string}")
     public void meLogueoConMiUsuarioYContraseña(String user, String password) {
-        /*try {
-            LoginSteps loginSteps = new LoginSteps(driver);
-            loginSteps.typeUser(user);
-            loginSteps.typePassword(password);
-            loginSteps.login();
-            screenShot();
-        } catch (Exception e){
-            System.out.println("Credenciales invalidas");
-            screenShot();
-            if (driver != null) {
-                driver.quit();
-            }
-            //driver.close();
-            Assert.fail("Error en el login. ");
-        }*/
         LoginSteps loginSteps = new LoginSteps(driver);
         loginSteps.typeUser(user);
         loginSteps.typePassword(password);
@@ -60,12 +45,6 @@ public class LoginStepdefs {
         if (!categoria){
             Assert.fail("No se encontro la categoria. " + category);
         }
-        /*try{
-            inventorySteps(driver).elegirCategoria(category,sub_category);
-            screenShot();
-        } catch (RuntimeException e) {
-            System.out.println(e.getMessage());
-        }*/
     }
 
     @Y("agrego {int} unidades del primer producto del carrito")

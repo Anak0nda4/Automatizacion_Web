@@ -24,16 +24,6 @@ public class LoginSteps {
     public void login(){
         this.driver.findElement(LoginPage.loginbtn).click();
     }
-    /*public void validarLogin(){
-        try {
-            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
-            WebElement error = wait.until(ExpectedConditions.visibilityOfElementLocated(LoginPage.credencialesIncorrectas));
-            System.out.println("Credenciales invalidas. " + error.getText());
-            driver.quit();
-        } catch (Exception e){
-            System.out.println("Login exitoso");
-        }
-    }*/
     public boolean validarLogin(){
         try {
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
